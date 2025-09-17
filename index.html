@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Al-Fath Akbar — Portofolio</title>
+  <style>
+    :root{--bg:#0f1724;--card:#1b2740;--muted:#9aa6bf;--accent:#0ea5b7}
+    *{box-sizing:border-box}
+    body{margin:0;font-family:Arial,Helvetica,sans-serif;background:var(--bg);color:#e6eef6;line-height:1.5}
+    .container{max-width:900px;margin:0 auto;padding:20px}
+    header{display:flex;align-items:center;gap:16px;margin-bottom:20px}
+    .logo{width:60px;height:60px;border-radius:12px;background:linear-gradient(135deg,#0ea5b7,#084c8a);display:flex;align-items:center;justify-content:center;font-weight:700;font-size:20px}
+    h1{margin:0;font-size:26px}
+    p.lead{color:var(--muted);margin:6px 0 0}
+    .card{background:var(--card);padding:18px;border-radius:12px;margin:14px 0}
+    .skills{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+    .skill{background:rgba(255,255,255,0.05);padding:6px 10px;border-radius:999px;font-size:13px;color:var(--muted)}
+    .projects{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px}
+    .proj{background:rgba(255,255,255,0.05);padding:12px;border-radius:10px}
+    .proj h3{margin:0 0 6px;font-size:16px}
+    .muted{color:var(--muted);font-size:14px}
+    footer{text-align:center;margin-top:20px;color:var(--muted);font-size:13px}
+    .btn{display:inline-block;padding:8px 12px;margin-top:8px;border-radius:8px;background:linear-gradient(90deg,var(--accent),#066d92);color:#06202a;text-decoration:none;font-weight:600}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="logo">AF</div>
+      <div>
+        <h1>Al-Fath Akbar</h1>
+        <p class="lead">Front-end Developer & Data Enthusiast</p>
+      </div>
+    </header>
+
+    <div class="card">
+      <h2>Tentang Saya</h2>
+      <p class="muted">Halo! Saya Al-Fath Akbar — pelajar / developer yang tertarik pada pembuatan website, visualisasi data, dan otomatisasi.</p>
+    </div>
+
+    <div class="card">
+      <h2>Keahlian</h2>
+      <div class="skills">
+        <div class="skill">HTML</div>
+        <div class="skill">CSS</div>
+        <div class="skill">JavaScript</div>
+        <div class="skill">React</div>
+        <div class="skill">Python</div>
+        <div class="skill">Data Visualization</div>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>Proyek Pilihan</h2>
+      <div class="projects">
+        <div class="proj">
+          <h3>Website Portofolio</h3>
+          <p class="muted">Single-page responsif dengan HTML/CSS/JS.</p>
+          <a class="btn" href="#">Lihat</a>
+        </div>
+        <div class="proj">
+          <h3>Dashboard Analisis Nilai</h3>
+          <p class="muted">Dashboard interaktif dengan Python & Charting.</p>
+          <a class="btn" href="#">Lihat</a>
+        </div>
+        <div class="proj">
+          <h3>Aplikasi Flashcards</h3>
+          <p class="muted">Belajar kosa kata interaktif.</p>
+          <a class="btn" href="#">Lihat</a>
+        </div>
+        <div class="proj">
+          <h3>Sistem Pelaporan Sekolah</h3>
+          <p class="muted">Prototype aplikasi laporan dengan privasi data.</p>
+          <a class="btn" href="#">Lihat</a>
+        </div>
+      </div>
+    </div>
+
+    <footer>
+      © <script>document.write(new Date().getFullYear())</script> Al-Fath Akbar — Dibuat dengan ❤
+    </footer>
+  </div>
+</body>
+</html>
